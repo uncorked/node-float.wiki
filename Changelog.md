@@ -1,19 +1,35 @@
-# 0.0.4
+# 1
+
+## 1.0
+
+### 1.0.1
+
+fixes typo
+
+### 1.0.0
+
+Completed CRUD tasks for /holidays and /milestones.
+
+# 0
+
+## 0.0
+
+### 0.0.4
 
 Completed CRUD tasks for /people and /tasks
 
-# 0.0.3
+### 0.0.3
 
 Adds a Task endpoint.
 
-# 0.0.2
+### 0.0.2
 
 Fixes restler usage so that first endpoints actually work.
 
-# 0.0.1
+### 0.0.1
 
 Documentation and publishing
 
-# 0.0.0
+### 0.0.0
 
 Structure and starting to implement `People.list` and `People.get`
