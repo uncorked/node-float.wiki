@@ -1,3 +1,7 @@
+# 0.0.4
+
+Completed CRUD tasks for /people and /tasks
+
 # 0.0.3
 
 Adds a Task endpoint.
