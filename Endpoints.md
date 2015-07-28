@@ -1,11 +1,13 @@
 The following sections each outline the various methods one can use on each of the endpoints. In addition to the parameters detailed in each section, every call may contain the following parameters. If these are included in the data object, they will be encoded into the url a la GET parameters.
 
 <table><tr><th>Parameter</th><th>Values</th><th>Notes</th></tr>
-<tr><td>active</td><td>0, 1</td><td>Used in People</td></tr>
+<tr><td>active</td><td>0, 1</td><td>Used in fetching People</td></tr>
+<tr><td>name</td><td>
 <tr><td>people_id</td><td>(integer)</td><td>Used to filter Tasks</td></tr>
 </table>
 
-Example usage: `float.People.list({active: 0}, function(err, list) { ... });` will call `GET https://api.floatschedule.com/api/v1/people/?active=0`
+Example usage: `float.People.list({}, function(err, list) { ... });` will call `GET https://api.floatschedule.com/api/v1/people`  
+`float.People.create({name: "Spencer Williams", job_title: "Developer", email: "s@spencerenglish.com", department_id: 2, skills: "Node,JavaScript"}, function(err, list) { ... });` will call `PUT https://api.floatschedule.com/api/v1/people/?name=Spencer%20Williams&job_title=Developer&email=s%40spencerenglish.com&department_id=2&skills=Node,JavaScript`
 
 
 # People
