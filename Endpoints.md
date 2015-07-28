@@ -14,6 +14,11 @@ The following sections each outline the various methods one can use on each of t
 <tr><td>start_date</td><td>(YYYY-MM-DD)</td><td>Used in creating Tasks</td></tr>
 <tr><td>end_date</td><td>(YYYY-MM-DD)</td><td>Used in creating Tasks</td></tr>
 <tr><td>hours_pd</td><td>(integer)</td><td>Used in creating Tasks</td></tr>
+<tr><td>project_name</td><td>(string)</td><td>Used in creating Projects</td></tr>
+<tr><td>description</td><td>(string)</td><td>Used in creating Projects</td></tr>
+<tr><td>color</td><td>(8-bit hex string)</td><td>Used in creating Projects</td></tr>
+<tr><td>client_id</td><td>(integer)</td><td>Used in creating Projects</td></tr>
+<tr><td>tags</td><td>(comma-separated strings)</td><td>Used in creating Projects</td></tr>
 </table>
 
 Example usage: `float.People.list({}, function(err, list) { ... });` will call `GET https://api.floatschedule.com/api/v1/people`
