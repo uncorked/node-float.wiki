@@ -8,6 +8,8 @@ The following sections each outline the various methods one can use on each of t
 <tr><td>department_id</td><td>(integer)</td><td>Used in creating/updating People</td></tr>
 <tr><td>skills</td><td>(comma-separated strings)</td><td>Used in creating/updating People</td></tr>
 <tr><td>people_id</td><td>(integer)</td><td>Used to filter Tasks</td></tr>
+<tr><td>start_day</td><td>(YYYY-MM-DD)</td><td>Used to filter Tasks</td></tr>
+<tr><td>weeks</td><td>(integer)</td><td>Used to filter Tasks</td></tr>
 </table>
 
 Example usage: `float.People.list({}, function(err, list) { ... });` will call `GET https://api.floatschedule.com/api/v1/people`
@@ -30,8 +32,9 @@ will call
 <table><tr><th>Method</th><th>Parameters</th><th>Returns</th></tr>
 <tr><td>list</td><td>none required</td><td>A list of people</td></tr>
 <tr><td>get</td><td>id</td><td>A person</td></tr>
-<tr><td>create</td><td>name, other things?</td><td>201 Created, and JSON with id of person</td></tr>
-<tr><td>update</td><td>id</td><td>200 OK</td></tr>
+<tr><td>create</td><td>name, other things?</td><td>id of person</td></tr>
+<tr><td>update</td><td>id</td><td></td></tr>
+<tr><td>delete</td><td>id</td><td></td></tr>
 </table>
 
 # Tasks
