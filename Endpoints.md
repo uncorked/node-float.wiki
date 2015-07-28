@@ -38,7 +38,7 @@ In general, `list` and `get` use GET, `create` uses POST, `update` uses PUT and 
 <tr><td>list</td><td>none required</td><td>A list of people</td></tr>
 <tr><td>get</td><td>id</td><td>A person</td></tr>
 <tr><td>create</td><td>name, other things?</td><td>id of new Person</td></tr>
-<tr><td>update</td><td>id</td><td></td></tr>
+<tr><td>update</td><td>id</td><td>the updated Person</td></tr>
 <tr><td>delete</td><td>id</td><td></td></tr>
 </table>
 
@@ -48,6 +48,6 @@ In general, `list` and `get` use GET, `create` uses POST, `update` uses PUT and 
 <tr><td>list</td><td>none required, <code>people_id</code> optional</td><td>A list of Tasks, sorted on the top-level by <code>people_id</code>. If <code>people_id</code> is passed in Parameters, only tasks for that person will be returned.</td></tr>
 <tr><td>get</td><td>id</td><td>One Task</td></tr>
 <tr><td>create</td><td>people_id, project_id, start_date, end_date, hours_pd</td><td>id of new Task</td></tr>
-<tr><td>update</td><td>id</td><td></td></tr>
+<tr><td>update</td><td>id</td><td>the updated Task</td></tr>
 <tr><td>delete</td><td>id</td><td></td></tr>
 </table>
