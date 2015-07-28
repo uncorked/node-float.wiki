@@ -6,8 +6,19 @@ The following sections each outline the various methods one can use on each of t
 <tr><td>people_id</td><td>(integer)</td><td>Used to filter Tasks</td></tr>
 </table>
 
-Example usage: `float.People.list({}, function(err, list) { ... });` will call `GET https://api.floatschedule.com/api/v1/people`  
-`float.People.create({name: "Spencer Williams", job_title: "Developer", email: "s@spencerenglish.com", department_id: 2, skills: "Node,JavaScript"}, function(err, list) { ... });` will call `PUT https://api.floatschedule.com/api/v1/people/?name=Spencer%20Williams&job_title=Developer&email=s%40spencerenglish.com&department_id=2&skills=Node,JavaScript`
+Example usage: `float.People.list({}, function(err, list) { ... });` will call `GET https://api.floatschedule.com/api/v1/people`
+
+and
+
+    float.People.create({name: "Spencer Williams",
+                         job_title: "Developer",
+                         email: "s@spencerenglish.com",
+                         department_id: 2,
+                         skills: "Node,JavaScript"},
+                        function(err, list) { ... });`
+will call
+
+    PUT https://api.floatschedule.com/api/v1/people/?name=Spencer%20Williams&job_title=Developer&email=s%40spencerenglish.com&department_id=2&skills=Node,JavaScript`
 
 
 # People
