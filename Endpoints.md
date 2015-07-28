@@ -37,9 +37,9 @@ In general, `list` and `get` use GET, `create` uses POST, `update` uses PUT and 
 <table><tr><th>Method</th><th>Parameters</th><th>Returns</th></tr>
 <tr><td>list</td><td>none required</td><td>A list of people</td></tr>
 <tr><td>get</td><td>id</td><td>A person</td></tr>
-<tr><td>create</td><td>name, other things?</td><td>id of new Person</td></tr>
+<tr><td>create</td><td>name</td><td>the new Person</td></tr>
 <tr><td>update</td><td>id</td><td>the updated Person</td></tr>
-<tr><td>delete</td><td>id</td><td></td></tr>
+<tr><td>delete</td><td>id</td><td>a status object showing action, status and the id of the deleted Person</td></tr>
 </table>
 
 # Tasks
