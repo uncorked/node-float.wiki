@@ -32,6 +32,16 @@ will call
 
 In general, `list` and `get` use GET, `create` uses POST, `update` uses PUT and `delete` uses DELETE.
 
+# Projects
+
+<table><tr><td>Method</td><td>Parameters</th><td>Returns</td></tr>
+<tr><td>list</td><td>none required</td><td>A list of Projects</td></tr>
+<tr><td>get</td><td>id</td><td>A Project</td></tr>
+<tr><td>create</td><td>name</td><td>the new Project</td></tr>
+<tr><td>update</td><td>id</td><td>the updated Project</td></tr>
+<tr><td>delete</td><td>id</td><td>a status object showing action, status and the id of the deleted Project</td></tr>
+</table>
+
 # People
 
 <table><tr><th>Method</th><th>Parameters</th><th>Returns</th></tr>
