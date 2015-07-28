@@ -69,3 +69,23 @@ In general, `list` and `get` use GET, `create` uses POST, `update` uses PUT and 
 <tr><td>update</td><td>id</td><td>the updated Task</td></tr>
 <tr><td>delete</td><td>id</td><td></td></tr>
 </table>
+
+# Holidays
+
+<table><tr><td>Method</td><td>Parameters</th><td>Returns</td></tr>
+<tr><td>list</td><td>none required</td><td>A list of Holidays</td></tr>
+<tr><td>get</td><td>id</td><td>A Holiday</td></tr>
+<tr><td>create</td><td>holiday_name</td><td>the new Holiday</td></tr>
+<tr><td>update</td><td>id</td><td>the updated Holiday</td></tr>
+<tr><td>delete</td><td>id</td><td>a status object showing action, status and the id of the deleted Holiday</td></tr>
+</table>
+
+# Milestones
+
+<table><tr><td>Method</td><td>Parameters</th><td>Returns</td></tr>
+<tr><td>list</td><td>none required</td><td>A list of Projects</td></tr>
+<tr><td>get</td><td>id</td><td>A Project</td></tr>
+<tr><td>create</td><td>name</td><td>the new Milestone</td></tr>
+<tr><td>update</td><td>id</td><td>the updated Milestone</td></tr>
+<tr><td>delete</td><td>id</td><td>a status object showing action, status and the id of the deleted Milestone</td></tr>
+</table>
