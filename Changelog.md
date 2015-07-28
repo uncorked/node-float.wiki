@@ -1,7 +1,3 @@
-# 1
-
-## 1.0
-
 ### 1.0.1
 
 fixes typo
@@ -9,10 +5,6 @@ fixes typo
 ### 1.0.0
 
 Completed CRUD tasks for /holidays and /milestones.
-
-# 0
-
-## 0.0
 
 ### 0.0.4
 
