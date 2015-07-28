@@ -7,9 +7,13 @@ The following sections each outline the various methods one can use on each of t
 <tr><td>email</td><td>(string)</td><td>Used in creating/updating People</td></tr>
 <tr><td>department_id</td><td>(integer)</td><td>Used in creating/updating People</td></tr>
 <tr><td>skills</td><td>(comma-separated strings)</td><td>Used in creating/updating People</td></tr>
-<tr><td>people_id</td><td>(integer)</td><td>Used to filter Tasks</td></tr>
+<tr><td>people_id</td><td>(integer)</td><td>Used in filtering/creating Tasks</td></tr>
 <tr><td>start_day</td><td>(YYYY-MM-DD)</td><td>Used to filter Tasks</td></tr>
 <tr><td>weeks</td><td>(integer)</td><td>Used to filter Tasks</td></tr>
+<tr><td>project_id</td><td>(integer)</td><td>Used in creating Tasks</td></tr>
+<tr><td>start_date</td><td>(YYYY-MM-DD)</td><td>Used in creating Tasks</td></tr>
+<tr><td>end_date</td><td>(YYYY-MM-DD)</td><td>Used in creating Tasks</td></tr>
+<tr><td>hours_pd</td><td>(integer)</td><td>Used in creating Tasks</td></tr>
 </table>
 
 Example usage: `float.People.list({}, function(err, list) { ... });` will call `GET https://api.floatschedule.com/api/v1/people`
@@ -26,13 +30,14 @@ will call
 
     PUT https://api.floatschedule.com/api/v1/people/?name=Spencer%20Williams&job_title=Developer&email=s%40spencerenglish.com&department_id=2&skills=Node,JavaScript
 
+In general, `list` and `get` use GET, `create` uses POST, `update` uses PUT and `delete` uses DELETE.
 
 # People
 
 <table><tr><th>Method</th><th>Parameters</th><th>Returns</th></tr>
 <tr><td>list</td><td>none required</td><td>A list of people</td></tr>
 <tr><td>get</td><td>id</td><td>A person</td></tr>
-<tr><td>create</td><td>name, other things?</td><td>id of person</td></tr>
+<tr><td>create</td><td>name, other things?</td><td>id of new Person</td></tr>
 <tr><td>update</td><td>id</td><td></td></tr>
 <tr><td>delete</td><td>id</td><td></td></tr>
 </table>
@@ -40,5 +45,9 @@ will call
 # Tasks
 
 <table><tr><th>Method</th><th>Parameters</th><th>Returns</th></tr>
-<tr><td>list</td><td>none required, <code>id</code> optional</td><td>A list of Tasks, sorted on the top-level by <code>people_id</code>. If <code>id</code> is passed in Parameters, only tasks for that person will be returned.</td></tr>
+<tr><td>list</td><td>none required, <code>people_id</code> optional</td><td>A list of Tasks, sorted on the top-level by <code>people_id</code>. If <code>people_id</code> is passed in Parameters, only tasks for that person will be returned.</td></tr>
+<tr><td>get</td><td>id</td><td>One Task</td></tr>
+<tr><td>create</td><td>people_id, project_id, start_date, end_date, hours_pd</td><td>id of new Task</td></tr>
+<tr><td>update</td><td>id</td><td></td></tr>
+<tr><td>delete</td><td>id</td><td></td></tr>
 </table>
