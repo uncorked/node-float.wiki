@@ -1,3 +1,7 @@
+# 0.0.3
+
+Adds a Task endpoint.
+
 # 0.0.2
 
 Fixes restler usage so that first endpoints actually work.
