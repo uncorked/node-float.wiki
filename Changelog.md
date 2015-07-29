@@ -1,3 +1,7 @@
+### 1.0.2
+
+turns off Debug mode. Enable it for your use case by passing "debug: 1" in the initial options object.
+
 ### 1.0.1
 
 fixes typo
