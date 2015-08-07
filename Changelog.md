@@ -1,3 +1,7 @@
+### 1.0.3
+
+Adds an option to log API requests (just the request for now, not the response). This is especially useful for tracking how many requests you're making and when. Maybe someday this package will do its own request-throttling...
+
 ### 1.0.2
 
 turns off Debug mode. Enable it for your use case by passing "debug: 1" in the initial options object.
