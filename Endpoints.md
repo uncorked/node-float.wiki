@@ -56,7 +56,7 @@ and
                          email: "s@spencerenglish.com",
                          department_id: 2,
                          skills: "Node,JavaScript"},
-                        function(err, list) { ... });`
+                        function(err, list) { ... });
 will result in
 
     PUT https://api.floatschedule.com/api/v1/people/?name=Spencer%20Williams&job_title=Developer&email=s%40spencerenglish.com&department_id=2&skills=Node,JavaScript
