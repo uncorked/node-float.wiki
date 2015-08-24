@@ -1,3 +1,11 @@
+### 1.0.5
+
+Pulls in new Clients endpoint, removes whitelisted parameters filter (since Float's API already does that).
+
+### 1.0.4
+
+Changes ownership from spilliams to uncorked
+
 ### 1.0.3
 
 Adds an option to log API requests (just the request for now, not the response). This is especially useful for tracking how many requests you're making and when. Maybe someday this package will do its own request-throttling...
