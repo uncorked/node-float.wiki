@@ -1,4 +1,4 @@
-The following sections each outline the various methods one can use on each of the endpoints. In addition to the parameters detailed in each section, every call may contain the following parameters. If these are included in the data object, they will be encoded into the url a la GET parameters.
+The following sections each outline the various methods one can use on each of the endpoints. In addition to the parameters detailed in each section, every call may contain various parameters. If these are included in the data object, they will be encoded into the url a la GET parameters. The following list shows some examples of parameters you may wish to send, and for what purpose:
 
 <table><tr><th>Parameter</th><th>Values</th><th>Notes</th></tr>
 <tr><td>active</td><td>0, 1</td><td>Used in fetching People</td></tr>
