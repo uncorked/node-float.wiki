@@ -1,4 +1,25 @@
-The following sections each outline the various methods one can use on each of the endpoints. In addition to the parameters detailed in each section, every call may contain various parameters. If these are included in the data object, they will be encoded into the url a la GET parameters. The following list shows some examples of parameters you may wish to send, and for what purpose:
+Setting up a new Float object gives you access to their API via a few endpoints:
+
+<table><tr><th>Endpoint</th><th>Description</th></tr>
+<tr><td>People</td><td>The people in your Float organization</td></tr>
+<tr><td>Projects</td><td>The projects set up in your Float organization</td></tr>
+<tr><td>Clients</td><td>The clients your Float projects are for</td></tr>
+<tr><td>Tasks</td><td>The individual tasks. These bind a People with a Project, along with start date, end date and number of hours.</td></tr>
+<tr><td>Holidays</td><td>The holidays set up for your Float organization</td></tr>
+<tr><td>Milestones</td><td>The milestones set up for your Float organization</td></tr>
+</table>
+
+A few methods are available for each endpoint:
+
+<table><tr><th>Method</th><th>HTTP Method</th><th>Parameters</th><th>Returns</th></tr>
+<tr><td>list</td><td>GET</td><td>none required. if one or more are provided, list may be filtered.</td><td>a list of items.</td></tr>
+<tr><td>get</td><td>GET</td><td>id</td><td>An item</td></tr>
+<tr><td>create</td><td>POST</td><td>one or more parameters, depending on the endpoint.</td><td>the new item.</td></tr>
+<tr><td>update</td><td>PUT</td><td>id</td><td>the updated item</td></tr>
+<tr><td>delete</td><td>DELETE</td><td>id</td><td>a status object showing action, status and the id of the deleted item</td></tr>
+</table>
+
+Parameters passed to an endpoint's method will be encoded into the url a la GET parameters. The following list shows some examples of parameters you may wish to send, and for what purpose:
 
 <table><tr><th>Parameter</th><th>Values</th><th>Notes</th></tr>
 <tr><td>active</td><td>0, 1</td><td>Used in fetching People</td></tr>
@@ -24,7 +45,9 @@ The following sections each outline the various methods one can use on each of t
 <tr><td>milestone_name</td><td>(string)</td><td>Used in creating Milestones</td></tr>
 </table>
 
-Example usage: `float.People.list({}, function(err, list) { ... });` will call `GET https://api.floatschedule.com/api/v1/people`
+# Example usage
+
+`float.People.list({}, function(err, list) { ... });` will result in `GET https://api.floatschedule.com/api/v1/people`
 
 and
 
@@ -34,58 +57,6 @@ and
                          department_id: 2,
                          skills: "Node,JavaScript"},
                         function(err, list) { ... });`
-will call
+will result in
 
     PUT https://api.floatschedule.com/api/v1/people/?name=Spencer%20Williams&job_title=Developer&email=s%40spencerenglish.com&department_id=2&skills=Node,JavaScript
-
-In general, `list` and `get` use GET, `create` uses POST, `update` uses PUT and `delete` uses DELETE.
-
-# Projects
-
-<table><tr><td>Method</td><td>Parameters</th><td>Returns</td></tr>
-<tr><td>list</td><td>none required</td><td>A list of Projects</td></tr>
-<tr><td>get</td><td>id</td><td>A Project</td></tr>
-<tr><td>create</td><td>project_name</td><td>the new Project</td></tr>
-<tr><td>update</td><td>id</td><td>the updated Project</td></tr>
-<tr><td>delete</td><td>id</td><td>a status object showing action, status and the id of the deleted Project</td></tr>
-</table>
-
-# People
-
-<table><tr><th>Method</th><th>Parameters</th><th>Returns</th></tr>
-<tr><td>list</td><td>none required</td><td>A list of people</td></tr>
-<tr><td>get</td><td>id</td><td>A person</td></tr>
-<tr><td>create</td><td>name</td><td>the new Person</td></tr>
-<tr><td>update</td><td>id</td><td>the updated Person</td></tr>
-<tr><td>delete</td><td>id</td><td>a status object showing action, status and the id of the deleted Person</td></tr>
-</table>
-
-# Tasks
-
-<table><tr><th>Method</th><th>Parameters</th><th>Returns</th></tr>
-<tr><td>list</td><td>none required, <code>people_id</code> optional</td><td>A list of Tasks, sorted on the top-level by <code>people_id</code>. If <code>people_id</code> is passed in Parameters, only tasks for that person will be returned.</td></tr>
-<tr><td>get</td><td>id</td><td>One Task</td></tr>
-<tr><td>create</td><td>people_id, project_id, start_date, end_date, hours_pd</td><td>id of new Task</td></tr>
-<tr><td>update</td><td>id</td><td>the updated Task</td></tr>
-<tr><td>delete</td><td>id</td><td></td></tr>
-</table>
-
-# Holidays
-
-<table><tr><td>Method</td><td>Parameters</th><td>Returns</td></tr>
-<tr><td>list</td><td>none required</td><td>A list of Holidays</td></tr>
-<tr><td>get</td><td>id</td><td>A Holiday</td></tr>
-<tr><td>create</td><td>holiday_name</td><td>the new Holiday</td></tr>
-<tr><td>update</td><td>id</td><td>the updated Holiday</td></tr>
-<tr><td>delete</td><td>id</td><td>a status object showing action, status and the id of the deleted Holiday</td></tr>
-</table>
-
-# Milestones
-
-<table><tr><td>Method</td><td>Parameters</th><td>Returns</td></tr>
-<tr><td>list</td><td>none required</td><td>A list of Projects</td></tr>
-<tr><td>get</td><td>id</td><td>A Project</td></tr>
-<tr><td>create</td><td>name</td><td>the new Milestone</td></tr>
-<tr><td>update</td><td>id</td><td>the updated Milestone</td></tr>
-<tr><td>delete</td><td>id</td><td>a status object showing action, status and the id of the deleted Milestone</td></tr>
-</table>
